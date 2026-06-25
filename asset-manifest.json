@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/website-library/static/css/main.93384a20.css",
+    "main.js": "/website-library/static/js/main.d69fd5c9.js",
+    "static/js/453.a631e99d.chunk.js": "/website-library/static/js/453.a631e99d.chunk.js",
+    "static/media/buku1.jpg": "/website-library/static/media/buku1.e1d4f01e3121bee2bff8.jpg",
+    "static/media/buku5.jpg": "/website-library/static/media/buku5.156bc596fe229de66237.jpg",
+    "static/media/buku4.png": "/website-library/static/media/buku4.684953306a0901509c70.png",
+    "static/media/buku6.jpeg": "/website-library/static/media/buku6.33a8924f8a38d3cdd905.jpeg",
+    "static/media/buku2.jpg": "/website-library/static/media/buku2.1592bff25a85f495888f.jpg",
+    "static/media/buku3.jpg": "/website-library/static/media/buku3.6c2969c5cf11f7f3d7b2.jpg",
+    "index.html": "/website-library/index.html",
+    "main.93384a20.css.map": "/website-library/static/css/main.93384a20.css.map",
+    "main.d69fd5c9.js.map": "/website-library/static/js/main.d69fd5c9.js.map",
+    "453.a631e99d.chunk.js.map": "/website-library/static/js/453.a631e99d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.93384a20.css",
+    "static/js/main.d69fd5c9.js"
+  ]
+}
